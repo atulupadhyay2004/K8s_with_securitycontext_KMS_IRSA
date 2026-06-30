@@ -1,0 +1,13 @@
+.env
+*.pem
+*.key
+*.crt
+
+aws-credentials
+credentials-velero
+
+*.log
+
+node_modules/
+
+kubeconfig
